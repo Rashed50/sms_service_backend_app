@@ -1,0 +1,29 @@
+[29-Oct-2021 12:16:49 UTC] PHP Warning:  require(/home/ienginee/public_html/vendor/autoload.php): failed to open stream: No such file or directory in /home/ienginee/public_html/index.php on line 34
+[29-Oct-2021 12:16:49 UTC] PHP Fatal error:  require(): Failed opening required '/home/ienginee/public_html/vendor/autoload.php' (include_path='.:/opt/alt/php74/usr/share/pear') in /home/ienginee/public_html/index.php on line 34
+[29-Oct-2021 12:16:50 UTC] PHP Warning:  require(/home/ienginee/public_html/vendor/autoload.php): failed to open stream: No such file or directory in /home/ienginee/public_html/index.php on line 34
+[29-Oct-2021 12:16:50 UTC] PHP Fatal error:  require(): Failed opening required '/home/ienginee/public_html/vendor/autoload.php' (include_path='.:/opt/alt/php74/usr/share/pear') in /home/ienginee/public_html/index.php on line 34
+[29-Oct-2021 12:32:10 UTC] PHP Warning:  require(/home/ienginee/public_html/vendor/autoload.php): failed to open stream: No such file or directory in /home/ienginee/public_html/index.php on line 34
+[29-Oct-2021 12:32:10 UTC] PHP Fatal error:  require(): Failed opening required '/home/ienginee/public_html/vendor/autoload.php' (include_path='.:/opt/alt/php74/usr/share/pear') in /home/ienginee/public_html/index.php on line 34
+[29-Oct-2021 13:02:11 UTC] PHP Warning:  require(/home/ienginee/public_html/vendor/autoload.php): failed to open stream: No such file or directory in /home/ienginee/public_html/index.php on line 34
+[29-Oct-2021 13:02:11 UTC] PHP Fatal error:  require(): Failed opening required '/home/ienginee/public_html/vendor/autoload.php' (include_path='.:/opt/alt/php74/usr/share/pear') in /home/ienginee/public_html/index.php on line 34
+[29-Oct-2021 13:32:11 UTC] PHP Warning:  require(/home/ienginee/public_html/vendor/autoload.php): failed to open stream: No such file or directory in /home/ienginee/public_html/index.php on line 34
+[29-Oct-2021 13:32:11 UTC] PHP Fatal error:  require(): Failed opening required '/home/ienginee/public_html/vendor/autoload.php' (include_path='.:/opt/alt/php74/usr/share/pear') in /home/ienginee/public_html/index.php on line 34
+[29-Oct-2021 14:02:10 UTC] PHP Warning:  require(/home/ienginee/public_html/vendor/autoload.php): failed to open stream: No such file or directory in /home/ienginee/public_html/index.php on line 34
+[29-Oct-2021 14:02:10 UTC] PHP Fatal error:  require(): Failed opening required '/home/ienginee/public_html/vendor/autoload.php' (include_path='.:/opt/alt/php74/usr/share/pear') in /home/ienginee/public_html/index.php on line 34
+[29-Oct-2021 14:32:11 UTC] PHP Warning:  require(/home/ienginee/public_html/vendor/autoload.php): failed to open stream: No such file or directory in /home/ienginee/public_html/index.php on line 34
+[29-Oct-2021 14:32:11 UTC] PHP Fatal error:  require(): Failed opening required '/home/ienginee/public_html/vendor/autoload.php' (include_path='.:/opt/alt/php74/usr/share/pear') in /home/ienginee/public_html/index.php on line 34
+[29-Oct-2021 14:48:17 UTC] PHP Warning:  require(/home/ienginee/public_html/../vendor/autoload.php): failed to open stream: No such file or directory in /home/ienginee/public_html/index.php on line 34
+[29-Oct-2021 14:48:17 UTC] PHP Fatal error:  require(): Failed opening required '/home/ienginee/public_html/../vendor/autoload.php' (include_path='.:/opt/alt/php74/usr/share/pear') in /home/ienginee/public_html/index.php on line 34
+[29-Oct-2021 14:48:20 UTC] PHP Warning:  require(/home/ienginee/public_html/../vendor/autoload.php): failed to open stream: No such file or directory in /home/ienginee/public_html/index.php on line 34
+[29-Oct-2021 14:48:20 UTC] PHP Fatal error:  require(): Failed opening required '/home/ienginee/public_html/../vendor/autoload.php' (include_path='.:/opt/alt/php74/usr/share/pear') in /home/ienginee/public_html/index.php on line 34
+[01-Nov-2023 15:12:55 UTC] PHP Fatal error:  Cannot redeclare App\Http\Controllers\Fontend\FontendController::openAppPolicy() in /home/ienginee/3Iengineer-project/app/Http/Controllers/Fontend/FontendController.php on line 74
+[22-Aug-2025 07:49:14 UTC] PHP Warning:  require(/home/onlinepr/public_html/../onlineproduct/vendor/autoload.php): Failed to open stream: No such file or directory in /home/onlinepr/public_html/index.php on line 34
+[22-Aug-2025 07:49:14 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/onlinepr/public_html/../onlineproduct/vendor/autoload.php' (include_path='.:/opt/cpanel/ea-php80/root/usr/share/pear') in /home/onlinepr/public_html/index.php:34
+Stack trace:
+#0 {main}
+  thrown in /home/onlinepr/public_html/index.php on line 34
+[22-Aug-2025 07:49:20 UTC] PHP Warning:  require(/home/onlinepr/public_html/../onlineproduct/vendor/autoload.php): Failed to open stream: No such file or directory in /home/onlinepr/public_html/index.php on line 34
+[22-Aug-2025 07:49:20 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/onlinepr/public_html/../onlineproduct/vendor/autoload.php' (include_path='.:/opt/cpanel/ea-php80/root/usr/share/pear') in /home/onlinepr/public_html/index.php:34
+Stack trace:
+#0 {main}
+  thrown in /home/onlinepr/public_html/index.php on line 34

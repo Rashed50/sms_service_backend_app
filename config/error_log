@@ -1,0 +1,20 @@
+[14-Jun-2024 03:13:22 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/ienginee/public_html/smsgateway-service/config/database.php:18
+Stack trace:
+#0 {main}
+  thrown in /home/ienginee/public_html/smsgateway-service/config/database.php on line 18
+[14-Aug-2024 03:40:28 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/ienginee/public_html/smsgateway-service/config/database.php:18
+Stack trace:
+#0 {main}
+  thrown in /home/ienginee/public_html/smsgateway-service/config/database.php on line 18
+[25-Aug-2024 23:00:14 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/ienginee/public_html/smsgateway-service/config/app.php:16
+Stack trace:
+#0 {main}
+  thrown in /home/ienginee/public_html/smsgateway-service/config/app.php on line 16
+[25-Aug-2024 23:00:14 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/ienginee/public_html/smsgateway-service/config/app.php:16
+Stack trace:
+#0 {main}
+  thrown in /home/ienginee/public_html/smsgateway-service/config/app.php on line 16
+[14-Oct-2024 07:14:06 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/ienginee/public_html/smsgateway-service/config/database.php:18
+Stack trace:
+#0 {main}
+  thrown in /home/ienginee/public_html/smsgateway-service/config/database.php on line 18
